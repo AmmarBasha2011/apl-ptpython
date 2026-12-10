@@ -3,7 +3,7 @@
  "package": "ptpython",
  "version": "1.0.0",
  "title": "مكتبة ptpython للغة APL",
- "description": "مكتبة ptpython للغة APL. كلمات عربية للغة APL تلف حزمة ptpython.",
+ "description": "صدفة بايثون تفاعلية غنية بأسماء عربية: الإكمال والأنماط والاختصارات.",
  "entry": "ptpython_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
